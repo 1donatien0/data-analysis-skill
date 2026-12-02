@@ -75,7 +75,7 @@ Large files (>100k rows) are sampled at 10,000 rows - noted in the report header
 
 ## Author
 
-Concepteur Donatien Byakombe · 2026
+Donatien Byakombe · 2026
 
 ## License
 

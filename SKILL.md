@@ -561,7 +561,7 @@ Every report must include these sections (skip sections with no data):
   </table>
   </div>
 
-  <footer>Généré par Claude · skill data-analysis · Concepteur Donatien Byakombe 2026</footer>
+  <footer>Généré par Claude · skill data-analysis · Donatien Byakombe 2026</footer>
 </div>
 
 <script>
