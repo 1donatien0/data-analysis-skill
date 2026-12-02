@@ -2,13 +2,15 @@
 
 A skill for Claude Code and Cowork that turns raw data files into interactive HTML reports with charts, statistics, and plain-language insights - readable by anyone, not just data experts.
 
+It actually reads the file (CSV, Excel, JSON, encodings, decimal comma), computes indicators, anomalies and correlations, then rewrites the findings in plain language before producing the HTML report. Edge cases are written down: do not invent data, report an unreadable file, and say when only one Excel sheet was analyzed.
+
 ## Installation
 
 ### Claude Code
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone <repo-url> ~/.claude/skills/data-analysis
+git clone https://github.com/1donatien0/data-analysis-skill.git ~/.claude/skills/data-analysis
 ```
 
 Or copy manually:
@@ -19,7 +21,7 @@ cp SKILL.md ~/.claude/skills/data-analysis/
 
 ### Cowork
 
-Install via **Settings > Capabilities > Install skill** and drop the `.skill` file.
+Install from `SKILL.md` in this repository: **Settings > Capabilities > Install skill**, then choose this folder. There is no separate `.skill` package to drop.
 
 ## Usage
 
@@ -43,7 +45,7 @@ The skill auto-detects the user's language and writes insights in the same langu
 
 ## What it produces
 
-A self-contained **HTML file** you can open in any browser:
+One **HTML file** you can open in any browser. The text, indicators and table are in the file. The charts load Chart.js from cdnjs.cloudflare.com, so they need an internet connection:
 
 | Section | Content |
 |---------|---------|
